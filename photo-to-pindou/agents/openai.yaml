@@ -1,0 +1,6 @@
+interface:
+  display_name: "照片转拼豆"
+  short_description: "把照片转成可施工的拼豆图纸，并生成具有真实互动感的生活场景图"
+  default_prompt: "使用 $photo-to-pindou 把这张图片转换为拼豆作品，并根据主体选择合适的展示与互动场景。"
+policy:
+  allow_implicit_invocation: true

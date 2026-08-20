@@ -1,2 +1,40 @@
-# photo-to-pindou
-Turn photos into craft-ready fuse bead patterns and realistic lifestyle mockups, with MARD color codes, bead counts, and interactive display scenes.
+# Photo to Pindou
+
+把照片、电影截图、宠物、食物、人物或建筑转换成可施工的拼豆图纸，以及带真实豆孔、厚度、投影、挂件五金和主体互动的生活场景图。
+
+## 差异点
+
+- 先识别主体、动作、容器、挂点和易断结构，再决定构图与展示方式。
+- 写实场景强调颗颗分明、真实厚度、正确受力、完全悬空和合理尺寸。
+- 手部场景默认使用自然纤细的女性手型，并从拼豆主色自动生成完整覆盖的淡雅美甲。
+- 支持 HEIC、截图去黑边、矩形建筑/风景图纸、透明母版检查与无白边前后对照。
+- 图纸使用 289 色 MARD 色卡，可输出定位线、色号和备料清单。
+
+## 安装
+
+将仓库里的 `photo-to-pindou` 文件夹复制到：
+
+```text
+~/.codex/skills/photo-to-pindou
+```
+
+重新打开 Codex 后，可直接说：
+
+```text
+使用 $photo-to-pindou 把这张照片做成拼豆作品，并生成适合分享的真实场景图。
+```
+
+## 输出模式
+
+- `chart`：MARD 色号施工图、定位线、备料清单
+- `preview`：确定性的拼豆预览
+- `lifestyle`：透明拼豆母版与写实互动场景
+- `pack`：去边原图、透明母版、生活场景、无白边前后对照；按需附图纸
+
+## 本地脚本
+
+确定性工具位于 `photo-to-pindou/scripts/`。依赖列在 `photo-to-pindou/requirements.txt`；`rembg` 只在本地自动抠图时使用，生活场景通常由可用的图像生成/编辑工具完成。
+
+## 隐私与版权
+
+仓库不包含测试时使用的个人照片、电影截图或生成成品。电影、动漫和游戏素材用于公开发布或商业化前，请确认相应授权。

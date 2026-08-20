@@ -1,0 +1,8 @@
+Pillow>=10.0
+numpy>=1.24
+scipy>=1.10
+# 可选：本机没有 heif-convert / ImageMagick / macOS sips 时用于读取 HEIC
+pillow-heif>=0.16
+# 可选：只有使用 prep.py --cutout 时才需要
+rembg>=2.0
+onnxruntime>=1.17
