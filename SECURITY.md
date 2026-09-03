@@ -12,7 +12,7 @@ If GitHub private vulnerability reporting is available for this repository, use 
 
 ## Data handling
 
-- The repository contains skill instructions, configuration, color data, and local helper scripts.
+- The repository contains skill instructions, configuration, color data, local helper scripts, and explicitly authorized web-sized showcase images under `examples/`.
 - Source photos are read from paths supplied during a task and are not intentionally committed to this repository.
 - Local scripts do not require an account or remote database.
 - Image-generation or editing services may have their own data policies. Review the policy of the selected service before sending sensitive images.
@@ -20,7 +20,9 @@ If GitHub private vulnerability reporting is available for this repository, use 
 
 ## Public examples
 
-No development photos, film screenshots, or generated samples are included in this repository. Any future public example must be explicitly authorized, stripped of metadata, and reviewed for privacy, likeness, copyright, trademarks, and visible personal information.
+The images currently published under `examples/` were explicitly authorized by the repository owner, converted to web-sized derivatives, stripped of original EXIF/GPS metadata, and reviewed as showcase material. They are not covered by the project's MIT License.
+
+Any additional public example must receive the same authorization and review for privacy, likeness, copyright, trademarks, and visible personal information. Raw source files should remain outside the repository.
 
 ## Third-party material
 

@@ -2,6 +2,18 @@
 
 All notable changes to this project are documented here.
 
+## [1.1.1] - 2026-09-03
+
+### Added
+
+- Added eight web-optimized, metadata-stripped before/after showcase images covering food, flowers, portraiture, characters, architecture, and landscape.
+- Added bilingual case notes describing each transformation and its subject-aware presentation rationale.
+
+### Changed
+
+- Added a prominent gallery entry to both READMEs.
+- Clarified that authorized showcase images are excluded from the MIT License.
+
 ## [1.1.0] - 2026-09-03
 
 ### Changed

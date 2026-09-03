@@ -63,6 +63,16 @@ $photo-to-pindou 去掉这张电影截图的黑边，再生成透明拼豆母版
 
 更详细的生活场景提示词和质量检查见 [写实场景生成规范](references/lifestyle-imagegen.md)。
 
+## Before & After 案例
+
+从饮料、花束、蛋糕，到人物、角色、建筑和横向风景，Skill 会根据主体选择不同的简化策略与展示方式。
+
+[查看 8 个完整案例，以及每一例的变化说明与设计思路 →](examples/README.md)
+
+| 柠檬气泡饮 | 佛罗伦萨大教堂 |
+| --- | --- |
+| [![柠檬气泡饮拼豆前后对照](examples/assets/01-lemon-drink-before-after.jpg)](examples/README.md#01--柠檬气泡饮) | [![佛罗伦萨大教堂拼豆前后对照](examples/assets/04-florence-cathedral-before-after.jpg)](examples/README.md#04--佛罗伦萨圣母百花大教堂) |
+
 ## 安装
 
 ### 方法一：下载 ZIP
@@ -119,6 +129,10 @@ photo-to-pindou/
 │   └── openai.yaml
 ├── evals/
 │   └── evals.json
+├── examples/
+│   ├── assets/
+│   ├── README.md
+│   └── README_EN.md
 ├── references/
 │   ├── lifestyle-imagegen.md
 │   └── mard-289.json
@@ -140,7 +154,7 @@ photo-to-pindou/
 
 ## 隐私与版权
 
-仓库不包含开发测试时使用的个人照片、电影截图或生成成品。请只上传和处理你有权使用的图片，不要把私人图片、原始 EXIF/GPS 信息或未授权素材提交到公开仓库。
+仓库的 `examples/` 仅包含仓库作者明确授权公开展示的网页尺寸案例，原始 EXIF/GPS 信息已移除；这些图片不在 MIT License 的授权范围内。除此之外，请不要把私人图片、原始元数据或未授权素材提交到公开仓库。
 
 电影、动漫和游戏截图属于二创素材。个人制作与分享、售卖图纸和批量商用的风险不同；公开发布或商业化前，请确认相应授权。
 

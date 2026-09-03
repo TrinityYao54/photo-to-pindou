@@ -63,6 +63,16 @@ If no mode is specified, the skill uses intent such as “pattern, color code, b
 
 See [Lifestyle Image Generation Guide](references/lifestyle-imagegen.md) for detailed scene prompts and quality checks.
 
+## Before & After gallery
+
+From drinks, bouquets, and cakes to portraits, characters, architecture, and wide landscapes, the skill changes its simplification and presentation strategy to fit the subject.
+
+[Explore all eight cases with transformation notes and design rationale →](examples/README_EN.md)
+
+| Lemon sparkling drink | Florence Cathedral |
+| --- | --- |
+| [![Lemon drink bead-art comparison](examples/assets/01-lemon-drink-before-after.jpg)](examples/README_EN.md#01--lemon-sparkling-drink) | [![Florence Cathedral bead-art comparison](examples/assets/04-florence-cathedral-before-after.jpg)](examples/README_EN.md#04--florence-cathedral) |
+
 ## Installation
 
 ### Option 1: Download ZIP
@@ -110,6 +120,10 @@ photo-to-pindou/
 ├── SKILL.md
 ├── agents/
 ├── evals/
+├── examples/
+│   ├── assets/
+│   ├── README.md
+│   └── README_EN.md
 ├── references/
 ├── scripts/
 ├── requirements.txt
@@ -123,7 +137,7 @@ photo-to-pindou/
 
 ## Privacy and copyright
 
-This repository does not include the personal photos, film screenshots, or generated results used during development. Process only images you are entitled to use, and do not commit private images, original EXIF/GPS metadata, or unauthorized material to a public repository.
+The `examples/` folder contains only web-sized cases explicitly authorized by the repository owner for public display. Their original EXIF/GPS metadata has been removed, and the images are not licensed under the MIT License. Do not commit other private images, original metadata, or unauthorized material to a public repository.
 
 Film, animation, and game imagery may constitute derivative material. Personal crafting and sharing, selling patterns, and commercial use carry different risks; confirm the necessary rights before public or commercial use.
 
