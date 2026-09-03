@@ -69,9 +69,9 @@ From drinks, bouquets, and cakes to portraits, characters, architecture, and wid
 
 [Explore all eight cases with transformation notes and design rationale →](examples/README_EN.md)
 
-| Lemon sparkling drink | Florence Cathedral |
+| Lemon sparkling drink | Colosseum travel portrait |
 | --- | --- |
-| [![Lemon drink bead-art comparison](examples/assets/01-lemon-drink-before-after.jpg)](examples/README_EN.md#01--lemon-sparkling-drink) | [![Florence Cathedral bead-art comparison](examples/assets/04-florence-cathedral-before-after.jpg)](examples/README_EN.md#04--florence-cathedral) |
+| [![Lemon drink bead-art comparison](examples/assets/01-lemon-drink-before-after.jpg)](examples/README_EN.md#01--lemon-sparkling-drink) | [![Colosseum portrait bead-art comparison](examples/assets/06-colosseum-portrait-before-after.jpg)](examples/README_EN.md#06--colosseum-travel-portrait) |
 
 ## Installation
 

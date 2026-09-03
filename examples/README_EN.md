@@ -98,9 +98,23 @@ Landscape depth comes from foreground, middle ground, background, and directiona
 
 This is both a portrait and a place. The conversion maintains the right-weighted person and architectural background so the result still reads as a travel memory rather than a generic silhouette.
 
-## 07 · Yellow leopard bag charm
+## 07 · Orange Niulai (“China Cow Can Fly”) car charm
 
-![Yellow leopard bag charm before and after](assets/07-yellow-leopard-bag-charm-before-after.jpg)
+![Orange Niulai car charm before and after](assets/07-orange-niulai-car-charm-before-after.jpg)
+
+**What changed**
+
+- Preserved Niulai's large frontal head, open arms, orange body, white muzzle, and dark brows and eyes while removing forest texture.
+- Used the flying pose as a hanging ornament, with a top loop and clear suspension below the rear-view mirror.
+- Continued the original green environment outside the car window and used realistic depth of field to isolate the bead subject.
+
+**Why this direction**
+
+Niulai's source scene in *China Cow Can Fly* already suggests forward flight, so suspension is more semantically natural than static hand holding. The scene turns the pose into real interaction and checks that both arms stay readable while hanging.
+
+## 08 · Yellow leopard bag charm
+
+![Yellow leopard bag charm before and after](assets/08-yellow-leopard-bag-charm-before-after.jpg)
 
 **What changed**
 
@@ -111,20 +125,6 @@ This is both a portrait and a place. The conversion maintains the right-weighted
 **Why this direction**
 
 The compact silhouette and bold yellow-black-brown palette suit a wearable charm. The bag scene demonstrates actual use and stress-tests the ears, tail, and top connection.
-
-## 08 · Orange flying character car charm
-
-![Orange car charm before and after](assets/08-orange-character-car-charm-before-after.jpg)
-
-**What changed**
-
-- Preserved the large frontal head, open arms, orange body, white muzzle, and dark brows and eyes while removing forest texture.
-- Used the flying pose as a hanging ornament, with a top loop and clear suspension below the rear-view mirror.
-- Continued the original green environment outside the car window and used realistic depth of field to isolate the bead subject.
-
-**Why this direction**
-
-The source already suggests forward flight, so suspension is more semantically natural than static hand holding. The scene turns the pose into real interaction and checks that both arms stay readable while hanging.
 
 ## Image rights
 

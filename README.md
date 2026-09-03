@@ -69,9 +69,9 @@ $photo-to-pindou 去掉这张电影截图的黑边，再生成透明拼豆母版
 
 [查看 8 个完整案例，以及每一例的变化说明与设计思路 →](examples/README.md)
 
-| 柠檬气泡饮 | 佛罗伦萨大教堂 |
+| 柠檬气泡饮 | 罗马斗兽场人像 |
 | --- | --- |
-| [![柠檬气泡饮拼豆前后对照](examples/assets/01-lemon-drink-before-after.jpg)](examples/README.md#01--柠檬气泡饮) | [![佛罗伦萨大教堂拼豆前后对照](examples/assets/04-florence-cathedral-before-after.jpg)](examples/README.md#04--佛罗伦萨圣母百花大教堂) |
+| [![柠檬气泡饮拼豆前后对照](examples/assets/01-lemon-drink-before-after.jpg)](examples/README.md#01--柠檬气泡饮) | [![罗马斗兽场人像拼豆前后对照](examples/assets/06-colosseum-portrait-before-after.jpg)](examples/README.md#06--罗马斗兽场人像) |
 
 ## 安装
 

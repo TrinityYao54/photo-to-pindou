@@ -2,6 +2,14 @@
 
 All notable changes to this project are documented here.
 
+## [1.1.2] - 2026-09-03
+
+### Changed
+
+- Renamed the orange flying character as Niulai from *China Cow Can Fly* and moved the car-charm case to example 07.
+- Moved the yellow leopard bag-charm case to example 08.
+- Changed the README cover pair to the lemon drink and Colosseum travel portrait.
+
 ## [1.1.1] - 2026-09-03
 
 ### Added
