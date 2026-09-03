@@ -1,6 +1,22 @@
+# macOS
+.DS_Store
+._*
+
+# Python
 __pycache__/
 *.py[cod]
-.DS_Store
 .venv/
+venv/
+
+# Local inputs and outputs
+input/
+output/
+outputs/
 dist/
 test-output/
+*.HEIC
+*.heic
+
+# Private working files
+private/
+scratch/
